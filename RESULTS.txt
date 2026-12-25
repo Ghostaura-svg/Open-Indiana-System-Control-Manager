@@ -1,0 +1,64 @@
+OpenIndiana System Control Center | Integrated edition
+Local Linux Mint preview with GCC (version below), CMake 3.28.3 and Qt 6.4.2.
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Clean Release build using sh run.sh test. GUI tested with Qt offscreen.
+The GUI test exercises all 27 embedded methods and sends a CPU simulation to Reports.
+OpenIndiana testing is still required. The earlier guest smoke exit 1 has extra diagnostics.
+Guest-only kstat, SMF, ZFS, IPS, process control and DTrace support were not validated here.
+      Start  1: smoke
+ 1/15 Test  #1: smoke ............................   Passed    0.27 sec
+      Start  2: services
+ 2/15 Test  #2: services .........................   Passed    0.01 sec
+      Start  3: storage
+ 3/15 Test  #3: storage ..........................   Passed    0.01 sec
+      Start  4: network
+ 4/15 Test  #4: network ..........................   Passed    0.01 sec
+      Start  5: accounts
+ 5/15 Test  #5: accounts .........................   Passed    0.01 sec
+      Start  6: packages
+ 6/15 Test  #6: packages .........................   Passed    0.01 sec
+      Start  7: inspect_file
+ 7/15 Test  #7: inspect_file .....................   Passed    0.03 sec
+      Start  8: inspect_groups
+ 8/15 Test  #8: inspect_groups ...................   Passed    0.02 sec
+      Start  9: trace
+ 9/15 Test  #9: trace ............................   Passed    0.03 sec
+      Start 10: logs
+10/15 Test #10: logs .............................   Passed    0.04 sec
+      Start 11: security
+11/15 Test #11: security .........................   Passed    0.03 sec
+      Start 12: alerts
+12/15 Test #12: alerts ...........................   Passed    0.03 sec
+      Start 13: reports
+13/15 Test #13: reports ..........................   Passed    0.06 sec
+      Start 14: exercise
+14/15 Test #14: exercise .........................   Passed    2.37 sec
+      Start 15: algorithms
+15/15 Test #15: algorithms .......................   Passed    0.86 sec
+
+100% tests passed, 0 tests failed out of 15
+
+Total Test time (real) =   3.81 sec
+Additional repeat checks using the local unity build
+    Start  1: smoke
+    Test  #1: smoke ............................   Passed    0.58 sec
+    Start  1: smoke
+    Test  #1: smoke ............................   Passed    0.64 sec
+    Start  1: smoke
+1/3 Test  #1: smoke ............................   Passed    0.66 sec
+    Start 14: exercise
+    Test #14: exercise .........................   Passed    3.36 sec
+    Start 14: exercise
+    Test #14: exercise .........................   Passed    3.90 sec
+    Start 14: exercise
+2/3 Test #14: exercise .........................   Passed    3.05 sec
+    Start 15: algorithms
+    Test #15: algorithms .......................   Passed    3.06 sec
+    Start 15: algorithms
+    Test #15: algorithms .......................   Passed    3.10 sec
+    Start 15: algorithms
+3/3 Test #15: algorithms .......................   Passed    3.44 sec
+
+100% tests passed, 0 tests failed out of 3
+
+Total Test time (real) =  21.83 sec
